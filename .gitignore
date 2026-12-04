@@ -1,0 +1,5 @@
+*.pro.user*
+build-*
+*.txt
+*.exe
+*.o
